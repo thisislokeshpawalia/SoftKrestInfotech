@@ -58,9 +58,37 @@ export const projects: Project[] = [
     ],
     color: "from-purple-500 to-pink-400",
   },
+  {
+    slug: "stories-of-kashi",
+    title: "Stories of Kashi",
+    client: "Stories of Kashi",
+    industry: "Travel & Heritage",
+    category: "Travel & Culture",
+    description:
+      "A culture-first heritage storytelling and experience booking platform for Varanasi, featuring curated walking tours, dawn boat odysseys, and digital pass management.",
+    longDescription:
+      "Stories of Kashi is a cultural storytelling collective and experiential booking platform founded by Varanasi native documentarian Suryanshu Shukla. We built a responsive, dark-themed web application showcasing heritage walks, sunrise boat odysseys, temple trails, and culinary journeys across Varanasi, complete with Cashfree payment integration, digital ticket pass retrieval, and rich structured SEO.",
+    technologies: [
+      "React",
+      "Supabase",
+      "Cashfree Payments",
+      "Responsive Design",
+      "SEO",
+    ],
+    url: "https://www.storiesofkashi.com",
+    screenshotUrl: "https://www.storiesofkashi.com",
+    highlights: [
+      "Online booking for heritage walks & dawn boat odysseys",
+      "Integrated Cashfree Payments & digital pass lookup portal",
+      "Rich Schema.org structured data & local SEO optimization",
+      "Dark-themed editorial design tailored to cultural storytelling",
+      "Real-time availability and bookings powered by Supabase",
+    ],
+    color: "from-amber-500 to-rose-500",
+  },
 ];
 
-export const categories = ["All", "Healthcare", "Education"];
+export const categories = ["All", "Healthcare", "Education", "Travel & Culture"];
 
 export function getProjectBySlug(slug: string): Project | undefined {
   return projects.find((p) => p.slug === slug);

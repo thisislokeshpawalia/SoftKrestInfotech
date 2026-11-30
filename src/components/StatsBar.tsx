@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 
 const stats = [
   {
-    value: 2,
+    value: 3,
     suffix: "+",
     label: "Projects Delivered",
     icon: (
@@ -14,7 +14,7 @@ const stats = [
     ),
   },
   {
-    value: 2,
+    value: 3,
     suffix: "+",
     label: "Happy Clients",
     icon: (

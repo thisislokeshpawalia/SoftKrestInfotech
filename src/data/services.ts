@@ -148,7 +148,7 @@ export const services: Service[] = [
           "We launch your website with thorough testing, performance optimization, and ongoing support.",
       },
     ],
-    relatedProjects: ["careseva", "ishakulam"],
+    relatedProjects: ["careseva", "ishakulam", "stories-of-kashi"],
   },
   {
     slug: "app-development",
@@ -412,7 +412,7 @@ export const services: Service[] = [
           "Track rankings, traffic, and conversions with detailed monthly reports and continuous optimization.",
       },
     ],
-    relatedProjects: ["ishakulam"],
+    relatedProjects: ["ishakulam", "stories-of-kashi"],
   },
   {
     slug: "hosting-maintenance",
